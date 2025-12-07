@@ -1,0 +1,27 @@
+{
+  "name": "HAMY",
+  "symbol": "H",
+  "description": "Token HAMY chính thức",
+  "image": "https://output_image.png",
+  "external_url": "https://your-website.com",
+  "attributes": [
+    { "trait_type": "Tier", "value": "Gold" },
+    { "trait_type": "Launch", "value": "2025" }
+  ],
+  "seller_fee_basis_points": 500,
+  "collection": {
+    "name": "HAMY Collection",
+    "family": "HAMY Tokens"
+  },
+  "properties": {
+    "creators": [
+      {
+        "address": "6oBvMTvNrxksq9619MQPHVXgaom4SowBDEafn79JRfnq",
+        "share": 70
+      }
+    ],
+    "files": [
+      { "uri": "https://link-to-your-logo.png", "type": "image/png" }
+    ]
+  }
+}
